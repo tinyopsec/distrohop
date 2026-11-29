@@ -82,6 +82,7 @@ _Still a work in progress. I add screenshots as I go._
 <p align="center">
   <img src="assets/freebsd.png" alt="FreeBSD Screenshot" width="49%">
   <img src="assets/freebsd1.webp" alt="FreeBSD + pfetch" width="49%">
+  <img src="assets/freebsd2.webp" alt="FreeBSD Screenshot 2" width="49%">
 </p>
 
 ---
